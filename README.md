@@ -82,13 +82,10 @@ Everything profiled for Bringg is published on APIs.io rather than in this repos
 - [Bringg Customers API](https://apis.io/apis/bringg/bringg-customers-api/) — The Customers API from Bringg — 5 operation(s) for customers.
 - [Bringg Delivery Blocks API](https://apis.io/apis/bringg/bringg-delivery-blocks-api/) — The Delivery Blocks API from Bringg — 8 operation(s) for delivery blocks.
 - [Bringg Delivery Slots API](https://apis.io/apis/bringg/bringg-delivery-slots-api/) — The Delivery Slots API from Bringg — 2 operation(s) for delivery slots.
-- [Bringg Drivers API](https://apis.io/apis/bringg/bringg-drivers-api/) — The Drivers API from Bringg — 15 operation(s) for drivers.
 - [Bringg Floating Inventory API](https://apis.io/apis/bringg/bringg-floating-inventory-api/) — The Floating Inventory API from Bringg — 4 operation(s) for floating inventory.
 - [Bringg Inventory API](https://apis.io/apis/bringg/bringg-inventory-api/) — The Inventory API from Bringg — 2 operation(s) for inventory.
-- [Bringg Notes API](https://apis.io/apis/bringg/bringg-notes-api/) — The Notes API from Bringg — 3 operation(s) for notes.
 - [Bringg Operations API](https://apis.io/apis/bringg/bringg-operations-api/) — The Operations API from Bringg — 1 operation(s) for operations.
 - [Bringg Order Configurations API](https://apis.io/apis/bringg/bringg-order-configurations-api/) — The Order Configurations API from Bringg — 2 operation(s) for order configurations.
-- [Bringg Orders API](https://apis.io/apis/bringg/bringg-orders-api/) — The Orders API from Bringg — 22 operation(s) for orders.
 - [Bringg Packages API](https://apis.io/apis/bringg/bringg-packages-api/) — The Packages API from Bringg — 6 operation(s) for packages.
 - [Bringg Parking Spots API](https://apis.io/apis/bringg/bringg-parking-spots-api/) — The Parking Spots API from Bringg — 5 operation(s) for parking spots.
 - [Bringg Planned Routes API](https://apis.io/apis/bringg/bringg-planned-routes-api/) — The Planned Routes API from Bringg — 2 operation(s) for planned routes.
@@ -101,9 +98,12 @@ Everything profiled for Bringg is published on APIs.io rather than in this repos
 - [Bringg Teams API](https://apis.io/apis/bringg/bringg-teams-api/) — The Teams API from Bringg — 8 operation(s) for teams.
 - [Bringg Users API](https://apis.io/apis/bringg/bringg-users-api/) — The Users API from Bringg — 6 operation(s) for users.
 - [Bringg Vehicle Profiles API](https://apis.io/apis/bringg/bringg-vehicle-profiles-api/) — The Vehicle Profiles API from Bringg — 5 operation(s) for vehicle profiles.
-- [Bringg Vehicles API](https://apis.io/apis/bringg/bringg-vehicles-api/) — The Vehicles API from Bringg — 8 operation(s) for vehicles.
-- [Bringg Waypoints API](https://apis.io/apis/bringg/bringg-waypoints-api/) — The Waypoints API from Bringg — 6 operation(s) for waypoints.
-- [Bringg Webhooks API](https://apis.io/apis/bringg/bringg-webhooks-api/) — The Webhooks API from Bringg — 7 operation(s) for webhooks.
+- [Bringg Drivers API](https://apis.io/apis/bringg/bringg-drivers-api/) — The Drivers API from Bringg, for drivers.
+- [Bringg Notes API](https://apis.io/apis/bringg/bringg-notes-api/) — The Notes API from Bringg, for notes.
+- [Bringg Orders API](https://apis.io/apis/bringg/bringg-orders-api/) — The Orders API from Bringg, for orders.
+- [Bringg Vehicles API](https://apis.io/apis/bringg/bringg-vehicles-api/) — The Vehicles API from Bringg, for vehicles.
+- [Bringg Waypoints API](https://apis.io/apis/bringg/bringg-waypoints-api/) — The Waypoints API from Bringg, for waypoints.
+- [Bringg Webhooks API](https://apis.io/apis/bringg/bringg-webhooks-api/) — The Webhooks API from Bringg, for webhooks.
 
 ### Published properties
 
@@ -145,12 +145,6 @@ Individual events and webhooks the provider emits.
 - [order.is_done](https://apis.io/channels/bringg/order-is-done/)
 - [order.marked_late](https://apis.io/channels/bringg/order-marked-late/)
 - …and 20 more published on APIs.io
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/bringg/](https://apis.io/graphqls/bringg/bringg-graphql/)
 
 #### Agentic access (1)
 
@@ -270,26 +264,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.bringg.com/)
 - [Documentation](https://developers.bringg.com)
 - [Getting started](https://developers.bringg.com/docs/overview)
+- [Support](https://help.bringg.com/)
 - [Changelog](https://developers.bringg.com/reference/changelog)
 - [Blog](https://www.bringg.com/resources/blog)
+- [Compliance](https://security.bringg.com/)
 - [Terms of service](https://developers.bringg.com/reference/terms-of-service)
+- [Privacy policy](https://www.bringg.com/privacy-policy)
 - [GitHub](https://github.com/bringg)
 - [Status](https://status.bringg.com)
 
 ## API Evangelist rating
 
-**Kin Score 48.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
+| Discoverability | 78.6 |
 | Contract quality | 69.8 |
 | Contract governance | 13.6 |
-| Operational transparency | 38.2 |
-| Developer ergonomics | 36.9 |
-| Access clarity | 31.6 |
+| Operational transparency | 47.6 |
+| Developer ergonomics | 53.6 |
+| Access clarity | 29.8 |
 
-**Agent readiness 28.2** — agent-aware
+**Agent readiness 27.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -302,7 +299,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -314,8 +311,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 34.2** — Telecommunications
+**Regulatory alignment 30.8** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bringg/](https://apis.io/providers/bringg/).
 
