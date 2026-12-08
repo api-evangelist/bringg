@@ -98,12 +98,12 @@ Everything profiled for Bringg is published on APIs.io rather than in this repos
 - [Bringg Teams API](https://apis.io/apis/bringg/bringg-teams-api/) — The Teams API from Bringg — 8 operation(s) for teams.
 - [Bringg Users API](https://apis.io/apis/bringg/bringg-users-api/) — The Users API from Bringg — 6 operation(s) for users.
 - [Bringg Vehicle Profiles API](https://apis.io/apis/bringg/bringg-vehicle-profiles-api/) — The Vehicle Profiles API from Bringg — 5 operation(s) for vehicle profiles.
-- [Bringg Drivers API](https://apis.io/apis/bringg/bringg-drivers-api/) — The Drivers API from Bringg, for drivers.
-- [Bringg Notes API](https://apis.io/apis/bringg/bringg-notes-api/) — The Notes API from Bringg, for notes.
-- [Bringg Orders API](https://apis.io/apis/bringg/bringg-orders-api/) — The Orders API from Bringg, for orders.
-- [Bringg Vehicles API](https://apis.io/apis/bringg/bringg-vehicles-api/) — The Vehicles API from Bringg, for vehicles.
-- [Bringg Waypoints API](https://apis.io/apis/bringg/bringg-waypoints-api/) — The Waypoints API from Bringg, for waypoints.
-- [Bringg Webhooks API](https://apis.io/apis/bringg/bringg-webhooks-api/) — The Webhooks API from Bringg, for webhooks.
+- [Bringg Drivers API](https://apis.io/apis/bringg/bringg-drivers-api/) — The Drivers API from Bringg — 15 operation(s) for drivers.
+- [Bringg Notes API](https://apis.io/apis/bringg/bringg-notes-api/) — The Notes API from Bringg — 3 operation(s) for notes.
+- [Bringg Orders API](https://apis.io/apis/bringg/bringg-orders-api/) — The Orders API from Bringg — 22 operation(s) for orders.
+- [Bringg Vehicles API](https://apis.io/apis/bringg/bringg-vehicles-api/) — The Vehicles API from Bringg — 8 operation(s) for vehicles.
+- [Bringg Waypoints API](https://apis.io/apis/bringg/bringg-waypoints-api/) — The Waypoints API from Bringg — 6 operation(s) for waypoints.
+- [Bringg Webhooks API](https://apis.io/apis/bringg/bringg-webhooks-api/) — The Webhooks API from Bringg — 7 operation(s) for webhooks.
 
 ### Published properties
 
@@ -264,6 +264,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.bringg.com/)
 - [Documentation](https://developers.bringg.com)
 - [Getting started](https://developers.bringg.com/docs/overview)
+- [API reference](https://developers.bringg.com/reference)
 - [Support](https://help.bringg.com/)
 - [Changelog](https://developers.bringg.com/reference/changelog)
 - [Blog](https://www.bringg.com/resources/blog)
